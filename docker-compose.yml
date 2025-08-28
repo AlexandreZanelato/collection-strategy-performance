@@ -1,0 +1,26 @@
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cpf-backend
+    ports:
+      - "8080:8080"
+    networks:
+      - testnet
+
+  jmeter:
+    build: ./jmeter
+    container_name: jmeter-runner
+    depends_on:
+      - backend
+    networks:
+      - testnet
+    volumes:
+      - ./jmeter:/jmeter
+
+networks:
+  testnet:
+    driver: bridge

@@ -1,0 +1,60 @@
+{
+	"info": {
+		"_postman_id": "30b51051-f8af-44bc-a22f-f84cf695c279",
+		"name": "Strategy - Blacklist",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46188974",
+		"_collection_link": "https://dev999-0358.postman.co/workspace/ead~8eda51be-f5e8-44af-99c3-265c1a7885c1/collection/46188974-30b51051-f8af-44bc-a22f-f84cf695c279?action=share&source=collection_link&creator=46188974"
+	},
+	"item": [
+		{
+			"name": "GET customer",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:8080/customers/23456789012",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"customers",
+						"23456789012"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST hashset",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"cpf\": \"12121212121\",\r\n  \"name\": \"José da Silva\"\r\n}\r\n",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:8080/customers/hashset",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "8080",
+					"path": [
+						"customers",
+						"hashset"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
